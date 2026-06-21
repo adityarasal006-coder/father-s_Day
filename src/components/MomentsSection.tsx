@@ -37,7 +37,7 @@ export default function MomentsSection() {
       {/* Background - Diwali Photo */}
       <div className="absolute inset-0">
         <img
-          src="/images/father-son-diwali-outside.jpg"
+          src="images/father-son-diwali-outside.jpg"
           alt="Father and Son celebrating Diwali"
           className="w-full h-full object-cover opacity-15"
         />

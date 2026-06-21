@@ -6,7 +6,7 @@ export default function HeroSection() {
       {/* Background Image - Real Father & Son Photo */}
       <div className="absolute inset-0">
         <img
-          src="/images/father-son-festive.jpg"
+          src="images/father-son-festive.jpg"
           alt="Father and Son"
           className="w-full h-full object-cover object-top"
         />

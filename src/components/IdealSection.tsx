@@ -10,7 +10,7 @@ export default function IdealSection() {
       {/* Background Image - Temple Visit */}
       <div className="absolute inset-0">
         <img
-          src="/images/father-son-temple.jpg"
+          src="images/father-son-temple.jpg"
           alt="Father and Son at Temple"
           className="w-full h-full object-cover"
         />

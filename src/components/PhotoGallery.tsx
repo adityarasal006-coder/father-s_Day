@@ -3,42 +3,42 @@ import { useRef, useState } from 'react';
 
 const photos = [
   {
-    src: '/images/father-portrait.jpg',
+    src: 'images/father-portrait.jpg',
     caption: 'My Father — The Man I Look Up To',
     span: 'col-span-1 row-span-2',
   },
   {
-    src: '/images/father-son-selfie.jpg',
+    src: 'images/father-son-selfie.jpg',
     caption: 'Us — Father & Son',
     span: 'col-span-2 row-span-1',
   },
   {
-    src: '/images/father-diwali.jpg',
+    src: 'images/father-diwali.jpg',
     caption: 'Your Smile Lights Up Every Festival',
     span: 'col-span-1 row-span-1',
   },
   {
-    src: '/images/father-son-temple.jpg',
+    src: 'images/father-son-temple.jpg',
     caption: 'Faith & Family — Our Temple Visits',
     span: 'col-span-1 row-span-2',
   },
   {
-    src: '/images/father-son-holi.jpg',
+    src: 'images/father-son-holi.jpg',
     caption: 'Colors of Joy With You',
     span: 'col-span-2 row-span-1',
   },
   {
-    src: '/images/father-son-festive.jpg',
+    src: 'images/father-son-festive.jpg',
     caption: 'Festivals Are Special Because Of You',
     span: 'col-span-1 row-span-1',
   },
   {
-    src: '/images/father-son-diwali-outside.jpg',
+    src: 'images/father-son-diwali-outside.jpg',
     caption: 'Celebrating Life Together',
     span: 'col-span-2 row-span-1',
   },
   {
-    src: '/images/father-car.jpg',
+    src: 'images/father-car.jpg',
     caption: 'Your Style, Your Grace',
     span: 'col-span-1 row-span-1',
   },
